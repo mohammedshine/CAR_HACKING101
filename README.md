@@ -60,3 +60,5 @@ Standards and How We Exploited It](https://documents.trendmicro.com/assets/A-Vul
 - [CAN-Injection](https://www.youtube.com/watch?v=XZK5TvnJjXg)
 - [CAN-DoS](https://www.youtube.com/watch?v=okrzUNDLgbo&list=PL9fPq3eQfaaDvq1LfuzwOF2p4PZFdKLeH&index=4)
 - [Keyfob Attack - Secquest](https://www.secquest.co.uk/white-papers/car-hacking)
+- [Intro To Car Hacking: Replay Attacks](https://tcm-sec.com/intro-to-car-hacking-replay-attacks/)
+- [Car Hacking: With or Without a Flipper Zero](https://www.youtube.com/watch?v=ZXZBnSihzFM)
